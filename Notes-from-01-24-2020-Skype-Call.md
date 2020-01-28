@@ -19,8 +19,21 @@ Differences between qFit1 and qFit3:
 -qFit3 now tries many more DoF at once then bumps down to 1DOF 
 -this can also cause some memory problems
 
--composite omit map now used & soft clash
+-composite omit map now used & soft clash (remove density)
 -lose aniso B
 -now ?? around CB (still in code but not implement at the moment)? 
+
+Goal of scaling:
+pcal- pobs
+could re-visit how this is done
+
+MIPQ
+-BIC is now on score versus previously was on cross correlation
+-qFit1 used discrete cut offs based on resolution, but qFit3 now uses BIC
+
+
+Meet in the summer?
+
+
 
 
