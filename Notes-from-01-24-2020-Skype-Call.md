@@ -13,15 +13,15 @@ Present: Stephanie, Henry, Blake, Gydo, Daniel
 -could we require that all atoms are 'good enough' density? W/local density measures- see Gydo's papers
 
 Differences between qFit1 and qFit3:
--used to have separate ?? classes
--short/long ac; build up -> which of these still exits?
+-used to have separate residue classes
+-short sidechain vs. long sidechain build-up -> which of these still exists?
 
 -qFit3 now tries many more DoF at once then bumps down to 1DOF 
 -this can also cause some memory problems
 
 -composite omit map now used & soft clash (remove density)
 -lose aniso B
--now ?? around CB (still in code but not implement at the moment)? 
+-now random around CB (still in code but not implement at the moment)? 
 
 Goal of scaling:
 pcal- pobs
