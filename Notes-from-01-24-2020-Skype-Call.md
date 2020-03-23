@@ -23,7 +23,7 @@ Present: Stephanie, Henry, Blake, Gydo, Daniel
   - now random around CB (still in code but not implement at the moment)?
 
 - Goal of scaling:
-  - `pcal-pobs`
+  - p<sub>cal</sub> - p<sub>obs<sub>
   - could re-visit how this is done
 
 - MIPQ 
